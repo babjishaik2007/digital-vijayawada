@@ -13,6 +13,7 @@ import { useEffect, type ReactNode } from "react";
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { SITE } from "../lib/site";
+import { MessageCircle } from "lucide-react";
 
 function NotFoundComponent() {
   return (
@@ -130,6 +131,7 @@ function RootComponent() {
       <Header />
       <main className="min-h-[60vh]"><Outlet /></main>
       <Footer />
+      <a href={SITE.whatsappHref} target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" className="fixed bottom-5 right-5 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-whatsapp text-ink-foreground shadow-lg transition hover:scale-105"><MessageCircle className="h-7 w-7" /></a>
     </QueryClientProvider>
   );
 }
@@ -170,6 +172,7 @@ function Footer() {
         </div>
         <div className="space-y-2 text-ink-foreground/70">
           <a href={SITE.phoneHref} className="block hover:text-primary">{SITE.phone}</a>
+          <a href={SITE.whatsappHref} target="_blank" rel="noopener noreferrer" className="block hover:text-primary">WhatsApp us</a>
           <a href={`mailto:${SITE.email}`} className="block break-all hover:text-primary">{SITE.email}</a>
           <p>{SITE.city}</p>
         </div>

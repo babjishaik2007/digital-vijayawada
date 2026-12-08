@@ -8,6 +8,7 @@ export const SITE = {
   city: "Vijayawada, Andhra Pradesh",
   phone: "9848533345",
   phoneHref: "tel:+919848533345",
+  whatsappHref: "https://wa.me/919848533345?text=Hi%20Digital%20Vijayawada%2C%20I%27d%20like%20to%20know%20more%20about%20your%20services.",
   email: "support@digitalvijayawada.com",
 };
 

@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState, type FormEvent } from "react";
-import { Phone, Mail, MapPin } from "lucide-react";
+import { Phone, Mail, MapPin, MessageCircle } from "lucide-react";
 import { SITE, SERVICES } from "@/lib/site";
 
 export const Route = createFileRoute("/contact")({
@@ -33,6 +33,7 @@ function Contact() {
         <p className="mt-6 text-lg text-muted-foreground">Tell us about your goals and we'll get back within one working day with a free plan.</p>
         <ul className="mt-10 space-y-5 text-lg">
           <li><a href={SITE.phoneHref} className="flex items-center gap-4 hover:text-primary"><Phone className="h-6 w-6 text-primary" />{SITE.phone}</a></li>
+          <li><a href={SITE.whatsappHref} target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 hover:text-primary"><MessageCircle className="h-6 w-6 text-primary" />WhatsApp: {SITE.phone}</a></li>
           <li><a href={`mailto:${SITE.email}`} className="flex items-center gap-4 break-all hover:text-primary"><Mail className="h-6 w-6 shrink-0 text-primary" />{SITE.email}</a></li>
           <li className="flex items-center gap-4"><MapPin className="h-6 w-6 text-primary" />{SITE.city}</li>
         </ul>

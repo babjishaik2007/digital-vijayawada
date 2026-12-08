@@ -33,6 +33,7 @@
   --font-display: "Space Grotesk", sans-serif;
   --font-sans: "Inter", sans-serif;
   --color-ink: var(--ink);
+  --color-whatsapp: var(--whatsapp);
   --color-ink-foreground: var(--ink-foreground);
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
@@ -87,6 +88,7 @@
   --primary: oklch(0.68 0.2 42);
   --primary-foreground: oklch(0.99 0.01 80);
   --ink: oklch(0.17 0.03 270);
+  --whatsapp: oklch(0.72 0.17 150);
   --ink-foreground: oklch(0.97 0.01 80);
   --secondary: oklch(0.96 0.015 70);
   --secondary-foreground: oklch(0.208 0.042 265.755);
